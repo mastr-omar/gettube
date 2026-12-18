@@ -74,7 +74,7 @@ pip install -U yt-dlp
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/mastr-omar/gettube.git](https://github.com/mastr-omar)
+   git clone [https://github.com/mastr-omar/gettube.git](https://github.com/mastr-omar/gettube.git)
    cd gettube
    ```
 
@@ -204,19 +204,4 @@ When a download finishes, its active row turns into a permanent completion line:
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
-```eserving Arabic, Turkish, CJK, and other scripts.
-
----
-
-## Requirements
-
-- **Python 3.8+**
-- **yt-dlp** (Python module)
-- **ffmpeg** (for merging video/audio and MP3 conversion)
-- **aria2c** *(optional — enables multi-connection acceleration)*
-
-### Installing Dependencies
-
-**Arch Linux:**
-```bash
-sudo pacman -S python python-yt-dlp ffmpeg aria2
+```
