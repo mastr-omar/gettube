@@ -209,6 +209,11 @@ When a download finishes, its active row turns into a permanent completion line:
 ```
 
 ---
+---
+
+## Desktop GUI
+
+Prefer a graphical interface? Check out **[gettube GUI](https://github.com/mastr-omar/gettube-gui)** — a standalone **PyQt6** desktop version with drag & drop, fast parallel channel previews, pause/resume support, and one-command desktop installation (`--install`).
 
 ## License
 
